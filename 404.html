@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Page not found | Cited facts by place</title>
+<meta name="description" content="There is no page at this address.">
+<meta name="robots" content="noindex">
+<style>
+/* One stylesheet for every page. No web fonts, no images, nothing loaded from another host. */
+:root {
+  color-scheme: light dark;
+  --bg: #faf9f6;
+  --surface: #ffffff;
+  --text: #1d1c1a;
+  --muted: #5d5a53;
+  --line: #dcd8cf;
+  --line-strong: #b9b4a8;
+  --link: #174a85;
+  --ok: #1d6437;
+  --ok-bg: #e8f3ea;
+  --warn: #7a4f00;
+  --warn-bg: #fbf0d6;
+  --bad: #94281a;
+  --bad-bg: #fbe6e1;
+  --none: #55524b;
+  --none-bg: #eeebe4;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #151514;
+    --surface: #1d1d1b;
+    --text: #e9e6df;
+    --muted: #a8a399;
+    --line: #34322d;
+    --line-strong: #55524a;
+    --link: #93b9f2;
+    --ok: #86d3a0;
+    --ok-bg: #17301f;
+    --warn: #e8bd68;
+    --warn-bg: #33290f;
+    --bad: #f2a092;
+    --bad-bg: #3a1a15;
+    --none: #b5b0a5;
+    --none-bg: #292824;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 1rem/1.55 var(--sans);
+  overflow-wrap: break-word;
+}
+a { color: var(--link); text-underline-offset: 0.15em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+.wrap { max-width: 46rem; margin: 0 auto; padding: 0 1rem; }
+.wide .wrap { max-width: 76rem; }
+.skip { position: absolute; left: -999rem; }
+.skip:focus { left: 1rem; top: 0.5rem; background: var(--surface); padding: 0.4rem 0.7rem; z-index: 2; }
+
+.site-head { border-bottom: 1px solid var(--line); background: var(--surface); }
+.site-head .wrap { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 1.25rem; padding-top: 0.8rem; padding-bottom: 0.8rem; }
+.site-name { font-family: var(--serif); font-size: 1.15rem; font-weight: 700; color: var(--text); text-decoration: none; }
+.site-head nav { display: flex; flex-wrap: wrap; gap: 0.15rem 1rem; font-size: 0.92rem; }
+.site-head nav a { color: var(--muted); text-decoration: none; padding: 0.2rem 0; }
+.site-head nav a:hover, .site-head nav a[aria-current="page"] { color: var(--text); text-decoration: underline; }
+
+main { padding: 1.5rem 0 2.5rem; }
+.crumbs { font-size: 0.88rem; color: var(--muted); margin: 0 0 0.9rem; }
+.crumbs a { color: var(--muted); }
+h1, h2, h3 { font-family: var(--serif); line-height: 1.2; text-wrap: balance; }
+h1 { font-size: clamp(1.6rem, 4.6vw, 2.25rem); margin: 0 0 0.6rem; letter-spacing: -0.01em; }
+h2 { font-size: 1.3rem; margin: 2rem 0 0.6rem; }
+h3 { font-size: 1.05rem; margin: 1.4rem 0 0.4rem; }
+p { margin: 0 0 0.9rem; }
+.lede { font-size: 1.08rem; color: var(--text); }
+.sub { color: var(--muted); margin-top: -0.2rem; }
+.small { font-size: 0.88rem; color: var(--muted); }
+ul, ol { padding-left: 1.25rem; margin: 0 0 0.9rem; }
+li { margin-bottom: 0.3rem; }
+time { white-space: nowrap; }
+
+.notice {
+  border: 1px solid var(--line-strong);
+  border-left: 4px solid var(--warn);
+  background: var(--surface);
+  padding: 0.75rem 0.9rem;
+  margin: 1rem 0 1.4rem;
+  font-size: 0.93rem;
+  border-radius: 3px;
+}
+.notice p { margin: 0 0 0.4rem; }
+.notice p:last-child { margin-bottom: 0; }
+
+.tag {
+  display: inline-block;
+  font: 600 0.78rem/1.3 var(--sans);
+  padding: 0.14rem 0.5rem;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+  vertical-align: 0.08em;
+}
+.st-ok { color: var(--ok); background: var(--ok-bg); }
+.st-warn { color: var(--warn); background: var(--warn-bg); }
+.st-bad { color: var(--bad); background: var(--bad-bg); }
+.st-none { color: var(--none); background: var(--none-bg); }
+.mark { font-size: 0.82rem; color: var(--muted); display: block; }
+.mark.st-warn, .mark.st-bad, .mark.st-none, .mark.st-ok { background: none; }
+.mark.st-warn { color: var(--warn); }
+.mark.st-bad { color: var(--bad); }
+.none { color: var(--none); font-style: italic; }
+
+/* topic cards on the home page */
+.topics { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 0.8rem; }
+.topics li { margin: 0; border: 1px solid var(--line); background: var(--surface); border-radius: 4px; padding: 0.9rem 1rem; }
+.topics h3 { margin: 0 0 0.3rem; font-size: 1.15rem; }
+.topics p { margin: 0 0 0.3rem; }
+.counts { font-size: 0.88rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+/* table of places against main facts */
+.tablewrap { margin: 1rem 0 1.5rem; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; font-variant-numeric: tabular-nums; }
+caption { text-align: left; color: var(--muted); font-size: 0.88rem; padding-bottom: 0.5rem; }
+th, td { text-align: left; vertical-align: top; padding: 0.5rem 0.7rem 0.5rem 0; border-bottom: 1px solid var(--line); }
+thead th { font: 600 0.8rem/1.3 var(--sans); color: var(--muted); border-bottom: 1px solid var(--line-strong); vertical-align: bottom; }
+tbody th { font-weight: 600; min-width: 9rem; }
+tbody th .hint { display: block; font-weight: 400; font-size: 0.82rem; color: var(--muted); }
+.tablewrap { overflow-x: auto; }
+td .c { display: block; min-width: 0; }
+td.text { min-width: 11rem; max-width: 22rem; }
+@media (max-width: 760px) {
+  .places thead { position: absolute; left: -999rem; }
+  .places caption { display: block; }
+  .places, .places tbody, .places tr, .places th, .places td { display: block; width: auto; max-width: none; min-width: 0; }
+  .places tr { border: 1px solid var(--line); background: var(--surface); border-radius: 4px; padding: 0.7rem 0.85rem; margin-bottom: 0.7rem; }
+  .places tbody th { border: 0; padding: 0 0 0.35rem; font-size: 1.05rem; font-family: var(--serif); }
+  .places td { border: 0; padding: 0.25rem 0; display: grid; grid-template-columns: minmax(0, 42%) minmax(0, 1fr); gap: 0.6rem; white-space: normal; }
+  .places td::before { content: attr(data-label); color: var(--muted); font-size: 0.85rem; }
+}
+
+/* at-a-glance list on a place page */
+.glance { margin: 1rem 0 1.5rem; border-top: 1px solid var(--line-strong); }
+.glance div { display: grid; grid-template-columns: minmax(0, 40%) minmax(0, 1fr); gap: 0.75rem; padding: 0.45rem 0; border-bottom: 1px solid var(--line); }
+.glance dt { color: var(--muted); font-size: 0.92rem; }
+.glance dt a { color: inherit; }
+.glance dd { margin: 0; font-variant-numeric: tabular-nums; }
+
+/* one fact */
+.fact { border: 1px solid var(--line); background: var(--surface); border-radius: 4px; padding: 1rem 1.1rem 0.4rem; margin: 0 0 1rem; }
+.fact h3 { margin: 0 0 0.15rem; font: 600 0.82rem/1.3 var(--sans); letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+.fact .value { font: 700 1.6rem/1.2 var(--serif); margin: 0 0 0.5rem; font-variant-numeric: tabular-nums; }
+.fact .value.long { font: 400 1.08rem/1.45 var(--sans); }
+.fact .value.absent { font-weight: 400; font-style: italic; color: var(--none); font-size: 1.25rem; }
+.fact .value.quiet { font: 400 1rem/1.45 var(--sans); color: var(--muted); }
+.fact .value .unit { font: 400 0.85rem/1 var(--sans); color: var(--muted); margin-left: 0.25rem; }
+.fact .status { margin: 0 0 0.6rem; font-size: 0.93rem; }
+.fact .status .tag { margin-right: 0.35rem; }
+.flag { border-left: 4px solid var(--warn); background: var(--warn-bg); color: var(--text); padding: 0.55rem 0.75rem; margin: 0 0 0.7rem; font-size: 0.93rem; border-radius: 2px; }
+.flag.ended { border-left-color: var(--bad); background: var(--bad-bg); }
+.def { color: var(--muted); font-size: 0.9rem; }
+.detail { margin: 0.4rem 0 0; border-top: 1px solid var(--line); }
+.detail div { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 0.75rem; padding: 0.55rem 0; border-bottom: 1px solid var(--line); }
+.detail div:last-child { border-bottom: 0; }
+.detail dt { color: var(--muted); font-size: 0.85rem; padding-top: 0.1rem; }
+.detail dd { margin: 0; font-size: 0.95rem; min-width: 0; }
+.detail dd p { margin: 0 0 0.4rem; }
+.detail dd p:last-child { margin-bottom: 0; }
+.url { font: 0.78rem/1.4 var(--mono); color: var(--muted); overflow-wrap: anywhere; display: block; margin-top: 0.15rem; }
+blockquote { margin: 0 0 0.4rem; padding: 0.1rem 0 0.1rem 0.8rem; border-left: 3px solid var(--line-strong); font-family: var(--serif); font-size: 1rem; overflow-wrap: anywhere; }
+@media (max-width: 560px) {
+  .detail div { grid-template-columns: 1fr; gap: 0.1rem; }
+  .fact { padding: 0.9rem 0.85rem 0.3rem; }
+  .fact .value { font-size: 1.4rem; }
+}
+
+.legend { margin: 0.6rem 0 1.2rem; padding: 0; list-style: none; }
+.legend li { margin: 0 0 0.5rem; }
+.pager { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1rem; margin: 1.6rem 0 0; font-size: 0.93rem; }
+
+.site-foot { border-top: 1px solid var(--line); background: var(--surface); padding: 1.2rem 0 2rem; font-size: 0.88rem; color: var(--muted); }
+.site-foot p { margin: 0 0 0.5rem; }
+.site-foot strong { color: var(--text); }
+.site-foot nav { display: flex; flex-wrap: wrap; gap: 0.2rem 1rem; margin-bottom: 0.7rem; }
+@media print {
+  .site-head nav, .skip, .pager { display: none; }
+  body { background: #fff; color: #000; }
+  .fact, .topics li { break-inside: avoid; }
+}
+</style>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+<div class="wrap">
+<a class="site-name" href="/cited-facts/">Cited facts by place</a>
+<nav aria-label="Site">
+<a href="/cited-facts/#topics">Topics</a>
+<a href="/cited-facts/method/">How it works</a>
+<a href="/cited-facts/corrections/">Corrections</a>
+<a href="/cited-facts/privacy/">Privacy</a>
+</nav>
+</div>
+</header>
+<main id="main">
+<div class="wrap">
+<h1>Page not found</h1>
+<p class="lede">There is no page at this address.</p>
+<p>It may have moved, or the address may be mistyped. You can start again from the <a href="/cited-facts/">home page</a>, or go to a topic:</p>
+<ul>
+<li><a href="/cited-facts/llc-fees/">LLC formation and annual fees by US state</a></li>
+<li><a href="/cited-facts/cosmetologist-license/">Cosmetologist licence requirements by US state</a></li>
+<li><a href="/cited-facts/heat-pump-rebates/">Residential heat pump rebates by US utility and program administrator</a></li>
+<li><a href="/cited-facts/dog-entry-rules/">Bringing a pet dog into another country from the United States</a></li>
+<li><a href="/cited-facts/college-admissions/">First-year admission requirements by US college</a></li>
+</ul>
+
+</div>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<nav aria-label="Footer">
+<a href="/cited-facts/">Home</a>
+<a href="/cited-facts/method/">How it works</a>
+<a href="/cited-facts/corrections/">Corrections and reporting an error</a>
+<a href="/cited-facts/privacy/">Privacy</a>
+</nav>
+<p><strong>Informational only. This is not legal, financial or professional advice.</strong> Confirm with the source before acting: every fact with a source links to the page it came from.</p>
+<p>The facts were gathered and checked by machine. No person has checked each value. A machine audit of 147 facts flagged 7. <a href="/cited-facts/method/">How it works</a>.</p>
+<p>Data files written on <time datetime="2026-11-17">17 November 2026</time>. That is not a check date: each fact shows the date it was checked.</p>
+</div>
+</footer>
+</body>
+</html>

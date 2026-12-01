@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stephendepatie.github.io/cited-facts/sitemap.xml

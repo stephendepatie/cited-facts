@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>How the facts are gathered and checked | Cited facts by place</title>
+<meta name="description" content="How these facts are gathered and checked by machine, what a machine audit found, and what no person has checked.">
+<link rel="canonical" href="https://stephendepatie.github.io/cited-facts/method/">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+<div class="wrap">
+<a class="site-name" href="../">Cited facts by place</a>
+<nav aria-label="Site">
+<a href="../#topics">Topics</a>
+<a href="../method/" aria-current="page">How it works</a>
+<a href="../corrections/">Corrections</a>
+<a href="../privacy/">Privacy</a>
+</nav>
+</div>
+</header>
+<main id="main">
+<div class="wrap">
+<p class="crumbs"><a href="../">Home</a> / How it works</p>
+<h1>How the facts are gathered and checked</h1>
+<p class="lede">Everything on this site was gathered by machine and checked by machine. No person has checked each value. This page says exactly what was done, so you can judge how far to rely on a fact.</p>
+
+<h2>What a fact is</h2>
+<p>A fact is one value about one topic in one place: for example a filing fee in one state. Each fact carries its value and unit, a link to its source, the words quoted from that source, a note, and the date it was checked. The site holds 1,326 facts across 5 topics.</p>
+
+<h2>How the facts are gathered</h2>
+<p>An AI research program was given a written definition of each fact and rules saying which sources count as official for the topic. It searched for the source, read the page, and recorded the value, the page address and the exact words it relied on. Where it could not find or open a source it recorded the fact as not found, usually with a note saying why. Some facts have not been researched yet; they are also shown as not found. Notes are written by the research program and sometimes mention its own limits, such as a page that refused to load. A few working terms in the notes are reworded for readers (for example, the program's own name for the script that re-opens pages is shown as “the checking script”, and remarks about the program's time limits are left out); the facts and the quoted words are never changed.</p>
+<p>Each fact page also says what the fact means, in a short plain definition based on the one the research program was given.</p>
+
+<h2>How the facts are checked</h2>
+<p>A separate script then opened every cited page again and looked for the quoted words on it. 1,151 of the 1,160 facts with a source passed that check. For the other 9 the script could not open the page, and those facts are marked “Quote not re-checked”.</p>
+<p>This check shows that the quoted words are on the cited page. It does not show that the value is the right reading of those words, or that the page is the best source.</p>
+
+<h2>The machine audit</h2>
+<p>On <time datetime="2026-11-17">17 November 2026</time> a separate AI agent audited a random sample of 150 facts that have a source, 30 from each topic. It re-read each cited page and judged whether the recorded value was right. It could not open the page for 3 of them. Of the remaining 147, it flagged 7: 3 as wrong and 4 as misleading.</p>
+<div class="tablewrap">
+<table>
+<caption>Facts flagged by the machine audit, by topic</caption>
+<thead><tr><th scope="col">Topic</th><th scope="col">Flagged</th><th scope="col">Audited</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="../llc-fees/">LLC formation and annual fees</a></th><td>2</td><td>29</td></tr>
+<tr><th scope="row"><a href="../cosmetologist-license/">Cosmetologist licence requirements</a></th><td>0</td><td>30</td></tr>
+<tr><th scope="row"><a href="../heat-pump-rebates/">Residential heat pump rebates</a></th><td>4</td><td>30</td></tr>
+<tr><th scope="row"><a href="../dog-entry-rules/">Bringing a pet dog into another country from the United States</a></th><td>0</td><td>28</td></tr>
+<tr><th scope="row"><a href="../college-admissions/">First-year admission requirements at US colleges</a></th><td>1</td><td>30</td></tr>
+</tbody>
+</table>
+</div>
+<p>The 7 flagged facts were researched again and corrected. In all, 10 facts have been corrected: 7 because the machine audit flagged them, 2 so that they agree with another corrected fact for the same place and 1 found during other work, not by the audit sample. Each is listed on the <a href="../corrections/">corrections page</a>, with the earlier value.</p>
+<p><strong>The audit is a second opinion from a machine, not proof.</strong> Two programs can make the same mistake. No person has checked each value against its source.</p>
+
+<h2>What the statuses mean</h2>
+<ul class="legend">
+<li><span class="tag st-ok">Stated by the source</span> The cited page states the value, a script found the quoted words on it, and the research program recorded the page as one of the official kinds of source for the topic.</li><li><span class="tag st-warn">Quote not re-checked</span> The research program recorded the value from an official kind of source, but a script could not open the cited page again to confirm the quoted words.</li><li><span class="tag st-warn">Stated by a source of another kind</span> The cited page states the value, but the research program recorded the page as “other”: not one of the official kinds of source for the topic.</li><li><span class="tag st-warn">Non-official source</span> The value comes from a source that is not official, because no official source was read for it. The page names the site it came from.</li><li><span class="tag st-bad">Sources conflict</span> Two sources disagree. The value shown is from the cited source, and the note says what the other source says.</li><li><span class="tag st-none">Not listed</span> A page that sets out the full list does not include this item. Where a second official page was not checked, or another part of the stricter check failed, the fact is marked unconfirmed.</li><li><span class="tag st-none">Not found</span> No source was found. Nothing is estimated or filled in. Not found does not mean there is none.</li>
+</ul>
+<div class="tablewrap">
+<table>
+<caption>All 1,326 facts by status</caption>
+<thead><tr><th scope="col">Status</th><th scope="col">Facts</th></tr></thead>
+<tbody>
+<tr><th scope="row">Stated by the source</th><td>979</td></tr>
+<tr><th scope="row">Quote not re-checked</th><td>9</td></tr>
+<tr><th scope="row">Stated by a source of another kind</th><td>1</td></tr>
+<tr><th scope="row">Non-official source</th><td>56</td></tr>
+<tr><th scope="row">Sources conflict</th><td>8</td></tr>
+<tr><th scope="row">Not listed by the source</th><td>36</td></tr>
+<tr><th scope="row">Not listed on the cited page (unconfirmed)</th><td>71</td></tr>
+<tr><th scope="row">Not found</th><td>166</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Where a fact is most likely to be wrong</h2>
+<ul>
+<li><strong>The source has changed since the check date.</strong> Each fact shows the date it was checked. Nothing here updates by itself after that date.</li>
+<li><strong>“Not listed” is the weakest status.</strong> It means a page that sets out a list does not include the item, which is easier to get wrong than quoting something a page says. In the audit, 3 of 16 sampled “not listed” facts were flagged, against 4 of 131 other facts. A “not listed” fact marked unconfirmed has not passed the stricter check that was added after the audit.</li>
+<li><strong>A short text can leave out a condition.</strong> Facts that sum up several requirements in one line may drop one of them even though the quoted words are on the page.</li>
+<li><strong>Amounts are not always comparable.</strong> A rebate may be per home, per ton or a share of cost, and a figure may be a cap or a starting amount. The note and the quoted words say which.</li>
+<li><strong>Offers end.</strong> Where a rebate fact or its note names an end date, the page shows the date. An offer whose end date had been reached on 1 December 2026, the date the pages were compared with, is shown as ended and is left out of the summary tables.</li>
+<li><strong>Some facts rest on a source that is not official.</strong> These are marked. 56 facts are marked “Non-official source”. 1 more is marked “Stated by a source of another kind”: the research program recorded its source as not one of the official kinds for the topic.</li>
+<li><strong>Deadlines pass.</strong> College deadlines are usually given without a year. Each is read as part of the application cycle (August to July) that was open on the date it was checked, and one that falls on or before 1 December 2026 is marked “deadline reached”.</li>
+</ul>
+
+<h2>Dates on this site</h2>
+<p><strong>Checked on</strong> is the date the research program read the source for that one fact. It is the only check date shown. The line at the foot of each page gives the date the data files were written; that is not a check date.</p>
+
+<h2>Reporting an error</h2>
+<p>If a fact is wrong or out of date, please report it. The <a href="../corrections/">corrections page</a> says how, and lists the corrections made so far.</p>
+
+</div>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<nav aria-label="Footer">
+<a href="../">Home</a>
+<a href="../method/">How it works</a>
+<a href="../corrections/">Corrections and reporting an error</a>
+<a href="../privacy/">Privacy</a>
+</nav>
+<p><strong>Informational only. This is not legal, financial or professional advice.</strong> Confirm with the source before acting: every fact with a source links to the page it came from.</p>
+<p>The facts were gathered and checked by machine. No person has checked each value. A machine audit of 147 facts flagged 7. <a href="../method/">How it works</a>.</p>
+<p>Data files written on <time datetime="2026-11-17">17 November 2026</time>. That is not a check date: each fact shows the date it was checked.</p>
+</div>
+</footer>
+</body>
+</html>
